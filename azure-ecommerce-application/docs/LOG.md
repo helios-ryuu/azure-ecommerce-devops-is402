@@ -231,3 +231,7 @@
 24. **`[ĐÃ LÀM]` Ngày 24/11/2026:** Tân trang giao diện Web (`frontend-php`), hoàn thiện tài liệu & sẵn sàng báo cáo KLTN `(Gói 5 — Hoàn thành 100%)`
     - Nâng cấp toàn bộ `frontend-php/` (`bootstrap.php`, `index.php`, `detail.php`, `add-to-cart.php`, `cart.php`, `login.php`, `register.php`) sang phong cách **Microsoft Minimal Fluent Design** (Mica, Acrylic topbar, SVG inline, responsive) tự động đổi theme **Blue (`#0078d4`) $\leftrightarrow$ Green (`#107c10`)** theo `order-svc/health`.
     - Kiểm tra cú pháp PHP 8.5 (`php -l`: 8/8 file không lỗi), đồng bộ 100% trạng thái trên `WBS.md`, `LOG.md`, `RUNBOOK.md` cho buổi tổng duyệt & báo cáo ngày **24/11/2026**.
+25. **`[ĐÃ LÀM]` Ngày 02/12/2026:** Dọn dẹp toàn bộ tài nguyên Cloud, Entra ID, GitHub CI/CD & Local sau khi hoàn thành báo cáo `(Kết thúc dự án — Chi phí duy trì $0)`
+    - **Microsoft Azure (`Azure for Students`):** Xóa toàn bộ Resource Group `rg-is402-ecommerce` (kèm 11 tài nguyên & 2 Managed RG của AKS và Synapse), xóa `NetworkWatcherRG` và Cost Budget `budget-is402-ecommerce` — xác minh `az group list`, `az resource list` và `az consumption budget list` đều trống (`0` tài nguyên).
+    - **Microsoft Entra ID & GitHub Actions:** Xóa App Registration & Service Principal `sp-is402-github-cicd`, xóa GitHub Secret `AZURE_CREDENTIALS` và vô hiệu hóa workflow `Deploy Cloud-Native E-Commerce to AKS` (`.github/workflows/deploy.yml`).
+    - **Máy Local:** Xóa toàn bộ file secret cục bộ (`secrets/`, `k8s/app-secrets.secret.yaml`) và dọn sạch các Podman images phát sinh của dự án.
